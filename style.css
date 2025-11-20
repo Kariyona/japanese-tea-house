@@ -110,7 +110,7 @@ background-image: url("images/japanese-teahouse.jpg");
     font-size: 12pt;
     line-height: 1.6;
     margin-bottom: 26px;
-    font-style: italic;
+    /* font-style: italic; */
 }
 
 .banner-buttons {
